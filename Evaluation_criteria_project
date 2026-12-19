@@ -1,0 +1,12 @@
+Evaluation Criteria
+Each participant or must demonstrate:
+• An end-to-end investigation for the same synthetic case in both LangGraph and Google ADK.
+• At least three functioning approved evidence tools, policy citations and safe handling of unavailable information.
+• Explainable outputs and a mandatory, enforced human decision gate.
+• A working REST API, automated validation/security tests and an auditable case history.
+• A documented Devin engineering assignment, reviewed changes and test evidence.
+Evaluation Process
+• Technical demonstration with a live code walkthrough and evidence traces.
+• Scenario-based tests for unauthorized/duplicate payments, missing policy, outages, injection and access control.
+• Framework comparison on matching inputs, output validity, reliability and review compliance.
+• Assessment using the detailed 100-mark rubric

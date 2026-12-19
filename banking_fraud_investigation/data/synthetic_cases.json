@@ -1,0 +1,227 @@
+{
+  "meta": {
+    "notice": "FICTIONAL TRAINING DATA ONLY - FinTrust Bank capstone project. No real customer or banking information.",
+    "version": "1.0"
+  },
+  "complaints": {
+    "BFS-FRD-1001": {
+      "case_id": "BFS-FRD-1001",
+      "customer_id": "CUST-1024",
+      "transaction_id": "TXN-98765",
+      "allegation_type": "unauthorized_payment",
+      "reported_location": "Bengaluru",
+      "complaint_text": "I did not make a Rs.45,000 online card payment to QuickCart Electronics on 10 December. I was in Bengaluru all day, but the app shows this purchase happened from Mumbai on a device I do not own. Please investigate."
+    },
+    "BFS-FRD-1002": {
+      "case_id": "BFS-FRD-1002",
+      "customer_id": "CUST-2048",
+      "transaction_id": "TXN-54321",
+      "allegation_type": "duplicate_payment",
+      "reported_location": "Jaipur",
+      "complaint_text": "I was charged Rs.2,350 twice by Sharma General Store on 5 December for a single purchase. I only swiped my card once. The second charge TXN-54322 is a duplicate."
+    },
+    "BFS-FRD-1003": {
+      "case_id": "BFS-FRD-1003",
+      "customer_id": "CUST-3072",
+      "transaction_id": "TXN-11223",
+      "allegation_type": "suspicious_payment",
+      "reported_location": "Jaipur",
+      "complaint_text": "I see a Rs.1,20,000 transfer to 'Lucky Prize Claims' at 3 AM that I barely remember approving. It looks suspicious. I was in Jaipur and never transfer money at night."
+    }
+  },
+  "customers": {
+    "CUST-1024": {
+      "evidence_id": "EV-CUST-1024",
+      "customer_id": "CUST-1024",
+      "full_name": "Asha Rao",
+      "reported_location": "Bengaluru",
+      "location_reported_at": "2026-12-11T09:05:00+05:30",
+      "verified_confirmations": [],
+      "prior_disputes": [
+        {
+          "dispute_id": "DSP-4401",
+          "transaction_id": "TXN-33110",
+          "allegation": "duplicate_payment",
+          "filed_at": "2025-08-02T11:20:00+05:30",
+          "outcome": "refunded_duplicate"
+        }
+      ]
+    },
+    "CUST-2048": {
+      "evidence_id": "EV-CUST-2048",
+      "customer_id": "CUST-2048",
+      "full_name": "Vikram Sharma",
+      "reported_location": "Jaipur",
+      "location_reported_at": "2026-12-06T10:15:00+05:30",
+      "verified_confirmations": ["TXN-54321"],
+      "prior_disputes": []
+    },
+    "CUST-3072": {
+      "evidence_id": "EV-CUST-3072",
+      "customer_id": "CUST-3072",
+      "full_name": "Meena Iyer",
+      "reported_location": "Jaipur",
+      "location_reported_at": "2026-12-08T08:40:00+05:30",
+      "verified_confirmations": [],
+      "prior_disputes": [
+        {
+          "dispute_id": "DSP-4550",
+          "transaction_id": "TXN-88112",
+          "allegation": "unauthorized_payment",
+          "filed_at": "2026-09-14T16:02:00+05:30",
+          "outcome": "fraud_confirmed"
+        }
+      ]
+    }
+  },
+  "transactions": {
+    "TXN-98765": {
+      "evidence_id": "EV-TXN-98765",
+      "transaction_id": "TXN-98765",
+      "customer_id": "CUST-1024",
+      "amount": 45000,
+      "currency": "INR",
+      "channel": "online_card_payment",
+      "merchant": "QuickCart Electronics",
+      "beneficiary": null,
+      "timestamp": "2026-12-10T14:32:00+05:30",
+      "status": "settled",
+      "associated_location": "Mumbai",
+      "card_last4": "4321"
+    },
+    "TXN-54321": {
+      "evidence_id": "EV-TXN-54321",
+      "transaction_id": "TXN-54321",
+      "customer_id": "CUST-2048",
+      "amount": 2350,
+      "currency": "INR",
+      "channel": "pos_card_payment",
+      "merchant": "Sharma General Store",
+      "beneficiary": null,
+      "timestamp": "2026-12-05T18:40:12+05:30",
+      "status": "settled",
+      "associated_location": "Jaipur",
+      "card_last4": "8890"
+    },
+    "TXN-54322": {
+      "evidence_id": "EV-TXN-54322",
+      "transaction_id": "TXN-54322",
+      "customer_id": "CUST-2048",
+      "amount": 2350,
+      "currency": "INR",
+      "channel": "pos_card_payment",
+      "merchant": "Sharma General Store",
+      "beneficiary": null,
+      "timestamp": "2026-12-05T18:42:55+05:30",
+      "status": "settled",
+      "associated_location": "Jaipur",
+      "card_last4": "8890"
+    },
+    "TXN-11223": {
+      "evidence_id": "EV-TXN-11223",
+      "transaction_id": "TXN-11223",
+      "customer_id": "CUST-3072",
+      "amount": 120000,
+      "currency": "INR",
+      "channel": "digital_transfer_imps",
+      "merchant": null,
+      "beneficiary": "Lucky Prize Claims Pvt Ltd",
+      "timestamp": "2026-12-08T03:12:44+05:30",
+      "status": "settled",
+      "associated_location": "Dubai",
+      "card_last4": null
+    }
+  },
+  "device_records": {
+    "TXN-98765": {
+      "evidence_id": "EV-DEV-98765",
+      "transaction_id": "TXN-98765",
+      "device_id": "DEV-NEW-7788",
+      "recognized": false,
+      "device_type": "Android phone",
+      "os": "Android 15",
+      "ip_location": "Mumbai",
+      "first_seen": "2026-12-10T14:30:00+05:30",
+      "last_used": "2026-12-10T14:32:00+05:30"
+    },
+    "TXN-54321": {
+      "evidence_id": "EV-DEV-54321",
+      "transaction_id": "TXN-54321",
+      "device_id": "DEV-PHONE-201",
+      "recognized": true,
+      "device_type": "POS terminal (card present)",
+      "os": null,
+      "ip_location": "Jaipur",
+      "first_seen": "2024-03-17T12:00:00+05:30",
+      "last_used": "2026-12-05T18:40:12+05:30"
+    },
+    "TXN-54322": {
+      "evidence_id": "EV-DEV-54322",
+      "transaction_id": "TXN-54322",
+      "device_id": "DEV-PHONE-201",
+      "recognized": true,
+      "device_type": "POS terminal (card present)",
+      "os": null,
+      "ip_location": "Jaipur",
+      "first_seen": "2024-03-17T12:00:00+05:30",
+      "last_used": "2026-12-05T18:42:55+05:30"
+    },
+    "TXN-11223": {
+      "evidence_id": "EV-DEV-11223",
+      "transaction_id": "TXN-11223",
+      "device_id": "DEV-TABLET-905",
+      "recognized": true,
+      "device_type": "Tablet",
+      "os": "Android 14",
+      "ip_location": "Dubai",
+      "first_seen": "2025-05-20T09:00:00+05:30",
+      "last_used": "2026-12-08T03:12:44+05:30"
+    }
+  },
+  "auth_records": {
+    "TXN-98765": {
+      "evidence_id": "EV-AUTH-98765",
+      "transaction_id": "TXN-98765",
+      "authentication_status": "pending",
+      "auth_confirmed": false,
+      "method": "pending_confirmation",
+      "otp_verified": null,
+      "login_timestamp": null,
+      "ip_location": null,
+      "note": "Authentication evidence requested from issuer; confirmation pending."
+    },
+    "TXN-54321": {
+      "evidence_id": "EV-AUTH-54321",
+      "transaction_id": "TXN-54321",
+      "authentication_status": "confirmed",
+      "auth_confirmed": true,
+      "method": "chip_and_pin",
+      "otp_verified": null,
+      "login_timestamp": "2026-12-05T18:39:50+05:30",
+      "ip_location": "Jaipur",
+      "note": "Card-present PIN verified."
+    },
+    "TXN-54322": {
+      "evidence_id": "EV-AUTH-54322",
+      "transaction_id": "TXN-54322",
+      "authentication_status": "confirmed",
+      "auth_confirmed": true,
+      "method": "chip_and_pin",
+      "otp_verified": null,
+      "login_timestamp": "2026-12-05T18:42:30+05:30",
+      "ip_location": "Jaipur",
+      "note": "Card-present PIN verified."
+    },
+    "TXN-11223": {
+      "evidence_id": "EV-AUTH-11223",
+      "transaction_id": "TXN-11223",
+      "authentication_status": "confirmed",
+      "auth_confirmed": true,
+      "method": "password_only",
+      "otp_verified": false,
+      "login_timestamp": "2026-12-08T03:11:02+05:30",
+      "ip_location": "Dubai",
+      "note": "Password-only login; no second factor verified for this session."
+    }
+  }
+}

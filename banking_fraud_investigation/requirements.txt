@@ -1,0 +1,26 @@
+# Pinned to the exact versions installed and smoke-tested in this project.
+# Recreate with:  pip install -r requirements.txt
+
+# --- Web / API ---
+fastapi==0.168.3
+uvicorn[standard]==0.58.0
+streamlit==1.68.0
+pydantic==2.14.4
+python-dotenv==1.2.4
+requests==2.34.2
+httpx==0.29.0          # used by FastAPI's TestClient in tests
+
+# --- GenAI ---
+google-genai==3.12.0   # official Gemini SDK
+google-adk==2.17.1     # Google Agent Development Kit (orchestration version B)
+
+# --- Orchestration ---
+langgraph==1.3.5
+langgraph-checkpoint-sqlite==3.2.0   # SQLite saver for workflow checkpoints
+
+# --- RAG ---
+chromadb==1.5.9        # ships all-MiniLM-L6-v2 as its default ONNX embedding
+tokenizers==0.22.2     # pin <1.0: tokenizers 1.x removed enable_truncation(), which chromadb's ONNX embedder still calls
+
+# --- Testing ---
+pytest==9.2.0
